@@ -20,3 +20,8 @@
     - 実習資料: [exercise-2-2.pdf](exercise/exercise-2-2.pdf)
   - 講義3 (2026-11-13)
     - 講義資料: [lecture-2-3.pdf](lecture/lecture-2-3.pdf)
+  - 実習3 (2026-12-04)
+    - 実習資料: [exercise-2-3.pdf](exercise/exercise-2-3.pdf)
+    - 補足資料
+       - 疎行列の扱いに関する補足 [sparse.pdf](exercise/sparse.pdf)
+    - [サンプルコード・データ](sample): cmatrix.h, matfree.c sparse.c, tridiagonal.c
