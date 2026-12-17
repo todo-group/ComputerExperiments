@@ -25,3 +25,7 @@
     - 補足資料
        - 疎行列の扱いに関する補足 [sparse.pdf](exercise/sparse.pdf)
     - [サンプルコード・データ](sample): cmatrix.h, matfree.c sparse.c, tridiagonal.c
+  - 講義4 (2026-12-18)
+    - 講義資料: [lecture-2-4.pdf](lecture/lecture-2-4.pdf)
+    - 補足資料
+       - 共役勾配法 [conjugate-gradient.pdf](lecture/conjugate-gradient.pdf)
