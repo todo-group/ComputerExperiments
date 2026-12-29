@@ -29,3 +29,6 @@
     - 講義資料: [lecture-2-4.pdf](lecture/lecture-2-4.pdf)
     - 補足資料
        - 共役勾配法 [conjugate-gradient.pdf](lecture/conjugate-gradient.pdf)
+  - 実習4 (2027-01-08)
+    - 実習資料: [exercise-2-4.pdf](exercise/exercise-2-4.pdf)
+    - [サンプルコード](sample): func_2d.h, poisson.h, poisson_dense.c, poisson_lu.c, poisson_sparse.c, steepest_descent_2d.c
